@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="banner.png" alt="Banner" width="600"/>
+    <img src="banner.png" alt="Banner" width="800"/>
 </div>
 
 ---
