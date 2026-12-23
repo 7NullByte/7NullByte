@@ -17,15 +17,11 @@
 <img src="https://thesvg.org/icons/javascript/default.svg" width="64" height="64" alt="JavaScript"/>
 <img src="https://thesvg.org/icons/typescript/default.svg" width="64" height="64" alt="TypeScript"/>
 <img src="https://thesvg.org/icons/python/default.svg" width="64" height="64" alt="Python"/>
-<img src="https://thesvg.org/icons/csharp/default.svg" width="64" height="64" alt="C#"/>
-<img src="https://thesvg.org/icons/cplusplus/default.svg" width="64" height="64" alt="C++"/>
 <img src="https://thesvg.org/icons/lua/default.svg" width="64" height="64" alt="Lua"/>
 <img src="https://thesvg.org/icons/rust/default.svg" width="64" height="64" alt="Rust"/>
-<img src="https://thesvg.org/icons/php/default.svg" width="64" height="64" alt="PHP"/>
 <img src="https://thesvg.org/icons/html5/default.svg" width="64" height="64" alt="HTML5"/>
 <img src="https://thesvg.org/icons/css3/default.svg" width="64" height="64" alt="CSS3"/>
 <img src="https://thesvg.org/icons/nodedotjs/default.svg" width="64" height="64" alt="Node.js"/>
-<img src="https://thesvg.org/icons/dotnet/default.svg" width="64" height="64" alt=".NET"/>
 <img src="https://thesvg.org/icons/oracle/default.svg" width="64" height="64" alt="Oracle"/>
 <img src="https://thesvg.org/icons/ovh/default.svg" width="64" height="64" alt="OVH"/>
 <img src="https://thesvg.org/icons/git/default.svg" width="64" height="64" alt="Git"/>
