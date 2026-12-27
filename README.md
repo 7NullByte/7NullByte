@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="https://7petpixel.vercel.app/api/pet?user=7NullByte&amp;species=dog&amp;hide=achievements%2Cprogress" alt="pixel-pet">
+<img src="https://7petpixel.vercel.app/api/pet?user=7NullByte&amp;name=Null&amp;species=dog&amp;hide=achievements%2Cprogress" alt="pixel-pet">
 
 </div>
 
