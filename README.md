@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="https://7petpixel.vercel.app/api/pet?user=7NullByte&amp;species=monkey&amp;theme=retro&amp;accessory=crown" alt="pixel-pet">
+<img src="https://7petpixel.vercel.app/api/pet?user=7NullByte&amp;species=monkey&amp;accessory=santa" alt="pixel-pet">
 
 </div>
 
