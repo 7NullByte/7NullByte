@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&lines=Building+Digital+Experiences;Backend+%26+System+Architecture;Turning+Ideas+Into+Reality;Think.+Build.+Improve" alt="Typing SVG"/>
+![Typing SVG](https://typeloom-eight.vercel.app/api/type?lines=Building+Digital+Experiences%3BBackend+%26+System+Architecture%3BTurning+Ideas+Into+Reality%3BThink.+Build.+Improve&effect=fade&theme=dark&vCenter=true&frame=none&font=Fira+Code&cursor=bar&multiline=false&center=true&repeat=true&color=a78bfa&size=26&width=800)
 
 </div>
 
