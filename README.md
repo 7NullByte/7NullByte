@@ -22,22 +22,22 @@
 
 <div align="center">
 
-<img src="https://thesvg.org/icons/javascript/default.svg" width="64" height="64" alt="JavaScript"/>
-<img src="https://thesvg.org/icons/typescript/default.svg" width="64" height="64" alt="TypeScript"/>
-<img src="https://thesvg.org/icons/python/default.svg" width="64" height="64" alt="Python"/>
-<img src="https://thesvg.org/icons/lua/default.svg" width="64" height="64" alt="Lua"/>
-<img src="https://thesvg.org/icons/rust/default.svg" width="64" height="64" alt="Rust"/>
-<img src="https://thesvg.org/icons/html5/default.svg" width="64" height="64" alt="HTML5"/>
-<img src="https://thesvg.org/icons/css3/default.svg" width="64" height="64" alt="CSS3"/>
-<img src="https://thesvg.org/icons/nodedotjs/default.svg" width="64" height="64" alt="Node.js"/>
-<img src="https://thesvg.org/icons/oracle/default.svg" width="64" height="64" alt="Oracle"/>
-<img src="https://thesvg.org/icons/ovh/default.svg" width="64" height="64" alt="OVH"/>
-<img src="https://thesvg.org/icons/git/default.svg" width="64" height="64" alt="Git"/>
-<img src="https://thesvg.org/icons/github/default.svg" width="64" height="64" alt="GitHub"/>
-<img src="https://thesvg.org/icons/figma/default.svg" width="64" height="64" alt="Figma"/>
-<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/adobe-creative-cloud/default.svg" width="64" height="64" alt="Adobe CC"/>
-<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/illustrator/default.svg" width="64" height="64" alt="Illustrator"/>
-<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/indesign/default.svg" width="64" height="64" alt="InDesign"/>
-<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/photoshop/default.svg" width="64" height="64" alt="Photoshop"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=javascript&style=icon&width=64&height=64" width="64" height="64" alt="JavaScript"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=typescript&style=icon&width=64&height=64" width="64" height="64" alt="TypeScript"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=python&style=icon&width=64&height=64" width="64" height="64" alt="Python"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=lua&style=icon&width=64&height=64" width="64" height="64" alt="Lua"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=rust&style=icon&width=64&height=64" width="64" height="64" alt="Rust"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=html&style=icon&width=64&height=64" width="64" height="64" alt="HTML5"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=css&style=icon&width=64&height=64" width="64" height="64" alt="CSS3"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=node&style=icon&width=64&height=64" width="64" height="64" alt="Node.js"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=oracle&style=icon&width=64&height=64" width="64" height="64" alt="Oracle"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=ovh&style=icon&width=64&height=64" width="64" height="64" alt="OVH"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=git&style=icon&width=64&height=64" width="64" height="64" alt="Git"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=github&style=icon&width=64&height=64" width="64" height="64" alt="GitHub"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=figma&style=icon&width=64&height=64" width="64" height="64" alt="Figma"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=adobecc&style=icon&width=64&height=64" width="64" height="64" alt="Adobe CC"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=illustrator&style=icon&width=64&height=64" width="64" height="64" alt="Illustrator"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=indesign&style=icon&width=64&height=64" width="64" height="64" alt="InDesign"/>
+<img src="https://sigilry.vercel.app/api/badge?preset=photoshop&style=icon&width=64&height=64" width="64" height="64" alt="Photoshop"/>
 
 </div>
