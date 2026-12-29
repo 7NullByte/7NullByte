@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![Typing SVG](https://typeloom-eight.vercel.app/api/type?lines=Building+Digital+Experiences%3BBackend+%26+System+Architecture%3BTurning+Ideas+Into+Reality%3BThink.+Build.+Improve&effect=fade&theme=dark&vCenter=true&frame=none&font=Fira+Code&cursor=bar&multiline=false&center=true&repeat=true&size=26&width=800)
+![Typing SVG](https://typeloom-eight.vercel.app/api/type?lines=Building+Digital+Experiences%3BBackend+%26+System+Architecture%3BTurning+Ideas+Into+Reality%3BThink.+Build.+Improve&vCenter=true&effect=shimmer&theme=dark&frame=orbit&width=800&size=26&center=true)
 
 </div>
 
